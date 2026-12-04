@@ -123,6 +123,7 @@ These are the branches, not a walk order. Each round, ask whichever are on the f
 - Does it need a new API endpoint, or can it reuse existing ones?
 - Does it need new database tables, cache keys, or external service columns?
 - Does it interact with external systems?
+- Does a piece carry a business rule or read a source of truth, with a second caller that exists or is named? Flag it "may be foundational" in the Intent Summary risks; the research phase does the look-back, not the grill.
 
 ### 6. Edge Cases & Risks
 - What happens when there's no data? (empty state)

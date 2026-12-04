@@ -59,7 +59,7 @@ Dispatch 4-5 research agents simultaneously (all model: "opus"):
 
 - **Agent: External API Research** — If external APIs involved: check rate limits, auth requirements, data formats. If browser/frontend: check CSP, CORS, browser compatibility. Skip if purely internal. Output: CONSTRAINTS + UNKNOWNS lists
 
-- **Agent: Prior Art Search** — Search codebase for similar features already built. Check if shared utilities or patterns exist for reuse. Output: PATTERNS + reuse opportunities
+- **Agent: Reuse Check** — Search codebase for similar features already built. Check if shared utilities or patterns exist for reuse. For each piece the grill flagged "may be foundational" (or that another feature is likely to call), give a reuse / bolster / rework verdict against what already exists. Output: PATTERNS + reuse opportunities + per-piece verdicts
 
 - **Agent: State / Timing / Race Hunt** — Required if the feature mutates a database, cache keys, shared state (e.g. override maps or equivalent), or triggers a refresh cycle. Skip for pure read/cosmetic features. Check for: stale `useMemo` traps (state setter followed by handler that reads the memo), cache-after-write invalidation hazards, React Query key coverage gaps, override confirmation semantics, re-entrancy (double-click), effect re-fire during pipeline churn, draft autosave debounce, DST in cron triggers, and secret-change → stale-bundle drift. Output: CONSTRAINTS + GOTCHAS keyed to specific project invariants.
 

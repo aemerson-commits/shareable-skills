@@ -163,7 +163,7 @@ behind"* — and offer to run the full close-out for that date before starting n
 Read and summarize:
 1. `memory/promises.md` — any unblocked deferred items?
 2. `memory/working-state.md` — any crash buffer / interrupted work?
-3. `memory/MEMORY.md` Active Alerts section — list all active warnings
+3. `memory/MEMORY.md` pinned lines — list all active warnings (a generated index has no hand-kept alerts section)
 
 If `promises.md` or `working-state.md` don't exist, that's fine — report clean state.
 
@@ -206,9 +206,9 @@ Only mention if there are recent additions worth calling out (new gotchas releva
 Check any pending infrastructure items from MEMORY.md alerts. For example:
 - Secrets that should be set
 - Services that should be running
-- Anything marked "Pending" in MEMORY.md Active Work sections
+- Anything a pinned memory file marks "Pending"
 
-Report verified items and clear resolved alerts from MEMORY.md.
+Report verified items. To clear a resolved one, edit the fact file behind it (unpin it or mark it RESOLVED) and regenerate the index; never hand-edit a generated index.
 
 **If the project tracks status in structured docs** (a roadmap, project cards, an admin dashboard), spot-check that the structured status agrees with reality — the recurring failure mode is a feature that shipped while its tracker still reads "in progress" or "not started," because nothing advanced it after an attended deploy that had no code commit (infra/secret/config changes count as ship events too). Don't auto-fix — surface mismatches and let the user confirm before reconciling.
 

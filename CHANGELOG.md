@@ -1,5 +1,19 @@
 # Changelog
 
+## 5.13.0 (2026-12-04)
+5 skill updates synced from internal source (changes since 2026-11-20), sanitized. +11 / −7 lines. 46 skills total.
+
+### Development Pipeline
+- `/grill-me` — a piece that carries a business rule or reads a source of truth, with a second caller that exists or is named, is flagged "may be foundational" in the Intent Summary risks
+- `/research-gate` — the Prior Art Search agent becomes Reuse Check: for each piece flagged foundational it gives a reuse / bolster / rework verdict against what already exists
+
+### Session Management
+- `/session-notes` — a PR merged into a component CI does not deploy is merged, not live; a queued question's context states only measured facts; a run worktree with no credentials records its read-back as unchecked, not failed; a generated memory index is never hand-edited
+- `/start-day` — alerts come from pinned memory files rather than a hand-kept section of a generated index; clear one by editing its fact file and regenerating
+
+### Reference & Conventions
+- `/model-selection` — a long-lived session you start is itself a main loop, so its brief may name the top-tier model
+
 ## 5.12.0 (2026-11-20)
 4 skill updates synced from internal source (changes since 2026-11-13), sanitized. +11 / −1 lines. 46 skills total.
 

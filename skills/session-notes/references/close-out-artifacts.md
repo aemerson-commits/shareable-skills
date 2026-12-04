@@ -151,7 +151,8 @@ documentation files.
 `memory/MEMORY.md` (in the repo, not the vault — use the Edit tool):
 
 - If the file is truncated past some size at session load, keep entries to one line and
-  consolidate or archive stale ones before adding.
+  consolidate or archive stale ones before adding. If the index is generated, never hand-edit
+  it: write or edit the fact file, then re-run the generator.
 - **Strike stale lines in the same edit** that records the new state — including any
   frontmatter/summary line used for recall, since that's the highest-leverage place to get it
   wrong. Don't park a correction under a "(historical)" heading below the old claim; notes
